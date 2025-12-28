@@ -1,0 +1,125 @@
+[
+  {
+    "title": "Point of Sales",
+    "category": "Retail Tech",
+    "description": "Application backend de gestion de point de vente avec gestion des produits, factures et stock.",
+    "image": "https://images.unsplash.com/photo-1604719312566-8912e9227c6a",
+    "technologies": ["Python", "FastAPI", "PostgreSQL"],
+    "context": "Projet académique orienté commerce et gestion des ventes",
+    "problem": "Gestion manuelle des ventes et du stock",
+    "solution": "Système backend structuré pour automatiser les ventes et le suivi du stock",
+    "security": [
+      "Validation des données côté backend",
+      "Gestion des rôles utilisateurs",
+      "Protection contre injections SQL"
+    ],
+    "result": "Application backend stable et extensible",
+    "highlights": [
+      "Gestion produits",
+      "Gestion factures",
+      "Structure backend claire"
+    ]
+  },
+  {
+    "title": "Car Rental Management",
+    "category": "Transport",
+    "description": "Système de gestion de location de voitures avec suivi des clients et des véhicules.",
+    "image": "https://images.unsplash.com/photo-1549924231-f129b911e442",
+    "technologies": ["Python", "Flask", "SQLite"],
+    "context": "Projet de gestion orienté transport",
+    "problem": "Difficulté à suivre les locations et disponibilités",
+    "solution": "Application permettant la gestion complète des locations",
+    "security": [
+      "Validation des entrées",
+      "Gestion des accès",
+      "Séparation logique des modules"
+    ],
+    "result": "Gestion simplifiée des locations",
+    "highlights": [
+      "Gestion voitures",
+      "Gestion clients",
+      "Suivi des locations"
+    ]
+  },
+  {
+    "title": "E-Shop Smartphone",
+    "category": "E-Commerce",
+    "description": "Site e-commerce pour la vente de smartphones avec panier et gestion des produits.",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9",
+    "technologies": ["JavaScript", "HTML", "CSS"],
+    "context": "Projet web orienté e-commerce",
+    "problem": "Absence de plateforme simple de vente en ligne",
+    "solution": "Création d’un site e-commerce fonctionnel",
+    "security": [
+      "Validation des formulaires",
+      "Contrôle des données utilisateur"
+    ],
+    "result": "Boutique en ligne fonctionnelle",
+    "highlights": [
+      "Panier",
+      "Catalogue produits",
+      "Interface simple"
+    ]
+  },
+  {
+    "title": "Backend DSI",
+    "category": "Backend API",
+    "description": "Backend PHP pour la gestion des utilisateurs et des données métiers.",
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c",
+    "technologies": ["PHP", "MySQL"],
+    "context": "Projet universitaire backend",
+    "problem": "Manque de centralisation des données",
+    "solution": "API backend avec base de données relationnelle",
+    "security": [
+      "Requêtes préparées",
+      "Validation serveur",
+      "Gestion sessions"
+    ],
+    "result": "Backend fonctionnel et structuré",
+    "highlights": [
+      "CRUD complet",
+      "Architecture backend",
+      "Connexion base de données"
+    ]
+  },
+  {
+    "title": "Bank Management App",
+    "category": "Finance",
+    "description": "Application en C simulant la gestion des comptes bancaires.",
+    "image": "https://images.unsplash.com/photo-1605902711622-cfb43c44367f",
+    "technologies": ["C"],
+    "context": "Projet algorithmique et structuration mémoire",
+    "problem": "Gestion complexe des comptes bancaires",
+    "solution": "Programme structuré avec fichiers et pointeurs",
+    "security": [
+      "Validation des opérations",
+      "Gestion des erreurs"
+    ],
+    "result": "Application console robuste",
+    "highlights": [
+      "Gestion comptes",
+      "Opérations bancaires",
+      "Logique métier claire"
+    ]
+  },
+  {
+    "title": "Portfolio Website",
+    "category": "Personal Branding",
+    "description": "Site portfolio personnel pour présenter les projets et compétences.",
+    "image": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8",
+    "technologies": ["TypeScript", "React"],
+    "context": "Besoin de valoriser les projets personnels",
+    "problem": "Manque de visibilité professionnelle",
+    "solution": "Portfolio moderne et dynamique",
+    "security": [
+      "Aucune donnée sensible",
+      "Bonne structuration frontend"
+    ],
+    "result": "Portfolio professionnel prêt pour recrutement",
+    "highlights": [
+      "Design moderne",
+      "Projets dynamiques",
+      "Code propre"
+    ]
+  }
+]

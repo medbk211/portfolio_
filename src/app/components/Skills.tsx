@@ -53,7 +53,7 @@ export function Skills() {
   ];
 
   return (
-    <section id="skills" className="py-20 bg-[#0F172A] relative overflow-hidden">
+    <section id="skills" className="py-20 bg-background relative overflow-hidden">
       {/* Background effects */}
       <div className="absolute inset-0">
         <div className="absolute top-1/4 right-1/4 w-96 h-96 bg-[#A855F7]/10 rounded-full blur-3xl"></div>
@@ -70,10 +70,10 @@ export function Skills() {
           <div className="inline-block px-4 py-2 bg-[#38BDF8]/10 rounded-full mb-4">
             <span className="text-[#38BDF8]">Compétences Techniques</span>
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold text-[#E5E7EB] mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
             Technical <span className="text-[#38BDF8]">Skills</span>
           </h2>
-          <p className="text-lg text-[#E5E7EB]/70 max-w-2xl mx-auto">
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Je me spécialise dans la création d'applications web scalables et centrées sur l'utilisateur. 
             Voici une liste des technologies et outils que j'utilise pour donner vie aux idées.
           </p>
@@ -90,19 +90,19 @@ export function Skills() {
               viewport={{ once: true }}
               className="group"
             >
-              <div className="bg-[#1E293B] p-6 rounded-lg border border-[#38BDF8]/20 hover:border-[#38BDF8]/40 transition-all h-full">
+              <div className="bg-card p-6 rounded-lg border border-[#38BDF8]/20 hover:border-[#38BDF8]/40 transition-all h-full">
                 <div
                   className="w-14 h-14 rounded-lg flex items-center justify-center mb-4 transition-all"
                   style={{ backgroundColor: `${category.color}20` }}
                 >
                   <category.icon className="w-7 h-7" style={{ color: category.color }} />
                 </div>
-                <h3 className="text-xl font-bold text-[#E5E7EB] mb-4">{category.title}</h3>
+                <h3 className="text-xl font-bold text-foreground mb-4">{category.title}</h3>
                 <div className="flex flex-wrap gap-2">
                   {category.skills.map((skill, skillIndex) => (
                     <span
                       key={skillIndex}
-                      className="px-3 py-1 bg-[#0F172A] rounded-full text-sm text-[#E5E7EB]/80 border border-[#38BDF8]/20"
+                      className="px-3 py-1 bg-input-background rounded-full text-sm text-muted-foreground border border-[#38BDF8]/20"
                     >
                       {skill}
                     </span>
@@ -121,8 +121,8 @@ export function Skills() {
           viewport={{ once: true }}
         >
           <div className="text-center mb-12">
-            <h3 className="text-3xl font-bold text-[#E5E7EB] mb-4">Services proposés</h3>
-            <p className="text-lg text-[#E5E7EB]/70">
+            <h3 className="text-3xl font-bold text-foreground mb-4">Services proposés</h3>
+            <p className="text-lg text-muted-foreground">
               Ce que je peux apporter à votre projet
             </p>
           </div>
@@ -135,15 +135,15 @@ export function Skills() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="bg-[#1E293B] p-8 rounded-lg border border-[#38BDF8]/20 hover:border-[#38BDF8]/40 transition-all group"
+                className="bg-card p-8 rounded-lg border border-[#38BDF8]/20 hover:border-[#38BDF8]/40 transition-all group"
               >
                 <div className="flex items-start gap-4">
                   <div className="w-2 h-2 rounded-full bg-[#38BDF8] mt-2 flex-shrink-0"></div>
                   <div>
-                    <h4 className="text-xl font-semibold text-[#E5E7EB] mb-2 group-hover:text-[#38BDF8] transition-colors">
+                    <h4 className="text-xl font-semibold text-foreground mb-2 group-hover:text-[#38BDF8] transition-colors">
                       {service.title}
                     </h4>
-                    <p className="text-[#E5E7EB]/70">{service.description}</p>
+                    <p className="text-muted-foreground">{service.description}</p>
                   </div>
                 </div>
               </motion.div>

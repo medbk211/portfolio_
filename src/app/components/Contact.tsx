@@ -27,14 +27,14 @@ export function Contact() {
     {
       icon: Mail,
       label: "Email",
-      value: "mohamed.briki@example.com",
-      link: "mailto:mohamed.briki@example.com",
+      value: "mohamedbriki211@gmail.com",
+      link: "mailto:mohamedbriki211@gmail.com",
     },
     {
       icon: Phone,
       label: "Téléphone",
-      value: "+216 XX XXX XXX",
-      link: "tel:+216XXXXXXXX",
+      value: "+216 96 998 941",
+      link: "tel:+21696998941",
     },
     {
       icon: MapPin,
@@ -48,7 +48,7 @@ export function Contact() {
     {
       icon: Github,
       label: "GitHub",
-      link: "https://github.com",
+      link: "https://github.com/medbk211",
       color: "#E5E7EB",
     },
     {
@@ -60,13 +60,13 @@ export function Contact() {
     {
       icon: Mail,
       label: "Email",
-      link: "mailto:mohamed.briki@example.com",
+      link: "mailto:mohamedbriki211@gmail.com",
       color: "#38BDF8",
     },
   ];
 
   return (
-    <section id="contact" className="py-20 bg-[#0F172A] relative overflow-hidden">
+    <section id="contact" className="py-20 bg-background relative overflow-hidden">
       {/* Background effects */}
       <div className="absolute inset-0">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-[#A855F7]/10 rounded-full blur-3xl"></div>
@@ -83,10 +83,10 @@ export function Contact() {
           <div className="inline-block px-4 py-2 bg-[#38BDF8]/10 rounded-full mb-4">
             <span className="text-[#38BDF8]">Contactez-moi</span>
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold text-[#E5E7EB] mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
             Travaillons <span className="text-[#38BDF8]">Ensemble</span>
           </h2>
-          <p className="text-lg text-[#E5E7EB]/70 max-w-2xl mx-auto">
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
             Vous avez un projet en tête ou simplement envie de discuter ? 
             N'hésitez pas à me contacter, je serais ravi d'échanger avec vous.
           </p>
@@ -100,11 +100,11 @@ export function Contact() {
             transition={{ duration: 0.6 }}
             viewport={{ once: true }}
           >
-            <div className="bg-[#1E293B] p-8 rounded-lg border border-[#38BDF8]/20">
-              <h3 className="text-2xl font-bold text-[#E5E7EB] mb-6">Envoyez-moi un message</h3>
+            <div className="bg-card p-8 rounded-lg border border-[#38BDF8]/20">
+              <h3 className="text-2xl font-bold text-foreground mb-6">Envoyez-moi un message</h3>
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div>
-                  <label htmlFor="name" className="block text-[#E5E7EB] mb-2">
+                  <label htmlFor="name" className="block text-foreground mb-2">
                     Nom complet
                   </label>
                   <input
@@ -114,13 +114,13 @@ export function Contact() {
                     value={formData.name}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 bg-[#0F172A] border border-[#38BDF8]/20 rounded-lg text-[#E5E7EB] focus:border-[#38BDF8] focus:outline-none transition-colors"
+                    className="w-full px-4 py-3 bg-input-background border border-[#38BDF8]/20 rounded-lg text-foreground focus:border-[#38BDF8] focus:outline-none transition-colors"
                     placeholder="Votre nom"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="email" className="block text-[#E5E7EB] mb-2">
+                  <label htmlFor="email" className="block text-foreground mb-2">
                     Email
                   </label>
                   <input
@@ -130,13 +130,13 @@ export function Contact() {
                     value={formData.email}
                     onChange={handleChange}
                     required
-                    className="w-full px-4 py-3 bg-[#0F172A] border border-[#38BDF8]/20 rounded-lg text-[#E5E7EB] focus:border-[#38BDF8] focus:outline-none transition-colors"
+                    className="w-full px-4 py-3 bg-input-background border border-[#38BDF8]/20 rounded-lg text-foreground focus:border-[#38BDF8] focus:outline-none transition-colors"
                     placeholder="votre.email@example.com"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="message" className="block text-[#E5E7EB] mb-2">
+                  <label htmlFor="message" className="block text-foreground mb-2">
                     Message
                   </label>
                   <textarea
@@ -146,7 +146,7 @@ export function Contact() {
                     onChange={handleChange}
                     required
                     rows={6}
-                    className="w-full px-4 py-3 bg-[#0F172A] border border-[#38BDF8]/20 rounded-lg text-[#E5E7EB] focus:border-[#38BDF8] focus:outline-none transition-colors resize-none"
+                    className="w-full px-4 py-3 bg-input-background border border-[#38BDF8]/20 rounded-lg text-foreground focus:border-[#38BDF8] focus:outline-none transition-colors resize-none"
                     placeholder="Parlez-moi de votre projet..."
                   />
                 </div>
@@ -171,8 +171,8 @@ export function Contact() {
             className="space-y-8"
           >
             {/* Contact Details */}
-            <div className="bg-[#1E293B] p-8 rounded-lg border border-[#38BDF8]/20">
-              <h3 className="text-2xl font-bold text-[#E5E7EB] mb-6">Informations de contact</h3>
+            <div className="bg-card p-8 rounded-lg border border-[#38BDF8]/20">
+              <h3 className="text-2xl font-bold text-foreground mb-6">Informations de contact</h3>
               <div className="space-y-4">
                 {contactInfo.map((info, index) => (
                   <div key={index} className="flex items-start gap-4">
@@ -180,16 +180,16 @@ export function Contact() {
                       <info.icon className="w-6 h-6 text-[#38BDF8]" />
                     </div>
                     <div>
-                      <div className="text-sm text-[#E5E7EB]/70 mb-1">{info.label}</div>
+                      <div className="text-sm text-muted-foreground mb-1">{info.label}</div>
                       {info.link ? (
                         <a
                           href={info.link}
-                          className="text-[#E5E7EB] hover:text-[#38BDF8] transition-colors"
+                          className="text-foreground hover:text-[#38BDF8] transition-colors"
                         >
                           {info.value}
                         </a>
                       ) : (
-                        <div className="text-[#E5E7EB]">{info.value}</div>
+                        <div className="text-foreground">{info.value}</div>
                       )}
                     </div>
                   </div>

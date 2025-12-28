@@ -32,7 +32,7 @@ export function About() {
   ];
 
   return (
-    <section id="about" className="py-20 bg-[#0F172A] relative overflow-hidden">
+    <section id="about" className="py-20 bg-background relative overflow-hidden">
       {/* Background gradient */}
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#38BDF8]/5 to-transparent"></div>
 
@@ -47,7 +47,7 @@ export function About() {
           <div className="inline-block px-4 py-2 bg-[#38BDF8]/10 rounded-full mb-4">
             <span className="text-[#38BDF8]">À propos</span>
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold text-[#E5E7EB] mb-4">
+          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
             Qui je suis & Ce que je fais
           </h2>
         </motion.div>
@@ -61,15 +61,15 @@ export function About() {
             viewport={{ once: true }}
             className="space-y-6"
           >
-            <p className="text-lg text-[#E5E7EB]/80 leading-relaxed">
+            <p className="text-lg text-muted-foreground leading-relaxed">
               Étudiant en informatique spécialisé en développement web. Curieux, rigoureux et orienté solution, 
               j'aime transformer des besoins métiers en applications performantes et maintenables.
             </p>
-            <p className="text-lg text-[#E5E7EB]/80 leading-relaxed">
+            <p className="text-lg text-muted-foreground leading-relaxed">
               Je travaille aussi bien sur le frontend que le backend avec une attention particulière 
               à la structure et à la qualité du code.
             </p>
-            <p className="text-lg text-[#E5E7EB]/80 leading-relaxed">
+            <p className="text-lg text-muted-foreground leading-relaxed">
               Passionné par les nouvelles technologies et toujours à la recherche de défis qui 
               me permettent d'apprendre et de grandir en tant que développeur.
             </p>
@@ -86,7 +86,7 @@ export function About() {
                   className="text-center"
                 >
                   <div className="text-3xl font-bold text-[#38BDF8] mb-2">{stat.value}</div>
-                  <div className="text-sm text-[#E5E7EB]/70">{stat.label}</div>
+                  <div className="text-sm text-muted-foreground">{stat.label}</div>
                 </motion.div>
               ))}
             </div>
@@ -107,13 +107,13 @@ export function About() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 viewport={{ once: true }}
-                className="bg-[#1E293B] p-6 rounded-lg border border-[#38BDF8]/20 hover:border-[#38BDF8]/40 transition-all group"
+                className="bg-card p-6 rounded-lg border border-[#38BDF8]/20 hover:border-[#38BDF8]/40 transition-all group"
               >
                 <div className="bg-[#38BDF8]/10 w-12 h-12 rounded-lg flex items-center justify-center mb-4 group-hover:bg-[#38BDF8]/20 transition-all">
                   <highlight.icon className="w-6 h-6 text-[#38BDF8]" />
                 </div>
-                <h3 className="text-lg font-semibold text-[#E5E7EB] mb-2">{highlight.title}</h3>
-                <p className="text-[#E5E7EB]/70">{highlight.description}</p>
+                <h3 className="text-lg font-semibold text-foreground mb-2">{highlight.title}</h3>
+                <p className="text-muted-foreground">{highlight.description}</p>
               </motion.div>
             ))}
           </motion.div>

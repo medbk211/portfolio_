@@ -10,15 +10,11 @@ import { Footer } from "./components/Footer";
 
 export default function App() {
   useEffect(() => {
-    // Add dark class to html element
-    document.documentElement.classList.add("dark");
-    
-    // Smooth scroll behavior
     document.documentElement.style.scrollBehavior = "smooth";
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#0F172A] font-['Inter',sans-serif]">
+    <div className="min-h-screen bg-background font-['Inter',sans-serif]">
       <Navigation />
       <main>
         <Hero />

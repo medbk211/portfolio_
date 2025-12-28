@@ -17,7 +17,7 @@ export function Hero() {
   };
 
   return (
-    <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden bg-[#0F172A] pt-20">
+    <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden bg-background pt-20">
       {/* Background effects */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-[#38BDF8]/10 rounded-full blur-3xl"></div>
@@ -38,15 +38,15 @@ export function Hero() {
             </div>
 
             <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6">
-              <span className="text-[#E5E7EB]">Salut, je suis </span>
+              <span className="text-foreground">Salut, je suis </span>
               <span className="text-[#38BDF8]">Mohamed Briki</span>
             </h1>
 
-            <h2 className="text-2xl md:text-3xl text-[#E5E7EB]/90 mb-6">
+            <h2 className="text-2xl md:text-3xl text-foreground mb-6">
               Développeur <span className="text-[#A855F7]">Full Stack</span> orienté performance et qualité logicielle
             </h2>
 
-            <p className="text-lg text-[#E5E7EB]/70 mb-8 leading-relaxed max-w-xl">
+            <p className="text-lg text-muted-foreground mb-8 leading-relaxed max-w-xl">
               Je développe des applications web modernes, fiables et bien structurées, pensées pour résoudre de vrais problèmes.
             </p>
 
@@ -75,15 +75,15 @@ export function Hero() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="relative hidden lg:block"
           >
-            <div className="bg-[#1E293B] rounded-lg shadow-2xl overflow-hidden border border-[#38BDF8]/20">
+            <div className="bg-card rounded-lg shadow-2xl overflow-hidden border border-[#38BDF8]/20">
               {/* Window Controls */}
-              <div className="bg-[#0F172A] px-4 py-3 flex items-center gap-2 border-b border-[#38BDF8]/20">
+              <div className="bg-background px-4 py-3 flex items-center gap-2 border-b border-[#38BDF8]/20">
                 <div className="flex gap-2">
                   <div className="w-3 h-3 rounded-full bg-red-500"></div>
                   <div className="w-3 h-3 rounded-full bg-yellow-500"></div>
                   <div className="w-3 h-3 rounded-full bg-green-500"></div>
                 </div>
-                <span className="text-[#E5E7EB]/50 text-sm ml-4">App.tsx</span>
+                <span className="text-muted-foreground text-sm ml-4">App.tsx</span>
               </div>
 
               {/* Code Content */}
